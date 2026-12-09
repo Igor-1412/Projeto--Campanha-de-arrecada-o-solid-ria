@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campanha Solidária</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="dist/script.js" defer></script>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+    <header class="bg-green-700 text-white text-center p-8">
+        <h1 class="text-3xl font-bold">Campanha Solidária</h1>
+        <p class="mt-2">Juntos podemos fazer a diferença!</p>
+    </header>
+
+    <main class="max-w-3xl mx-auto p-6">
+
+        <section class="bg-white rounded-xl shadow p-6 mb-6">
+            <h2 class="text-xl font-bold text-green-700 mb-3">
+                Objetivo da campanha
+            </h2>
+            <p>
+                Arrecadar alimentos para ajudar famílias em situação
+                de vulnerabilidade social. Nossa meta é arrecadar
+                600 itens.
+            </p>
+        </section>
+
+        <section class="bg-white rounded-xl shadow p-6 mb-6">
+            <h2 class="text-xl font-bold text-green-700 mb-3">
+                Itens aceitos
+            </h2>
+            <ul class="list-disc ml-6">
+                <li>Arroz</li>
+                <li>Feijão</li>
+                <li>Macarrão</li>
+                <li>Leite</li>
+                <li>Óleo</li>
+                <li>Enlatados</li>
+            </ul>
+        </section>
+
+        <section class="bg-white rounded-xl shadow p-6 mb-6">
+            <h2 class="text-xl font-bold text-green-700 mb-3">
+                Como participar?
+            </h2>
+            <p>
+                Você pode participar doando alimentos,
+                divulgando a campanha ou ajudando na organização
+                das arrecadações.
+            </p>
+        </section>
+
+        <section class="bg-white rounded-xl shadow p-6 mb-6">
+            <h2 class="text-xl font-bold text-green-700 mb-4">
+                Registrar arrecadações
+            </h2>
+
+            <div class="grid grid-cols-2 gap-4">
+
+                <div>
+                    <label>Coleta 1</label>
+                    <input id="c1" type="number" min="0" value="0"
+                        class="w-full border rounded p-2">
+                </div>
+
+                <div>
+                    <label>Coleta 2</label>
+                    <input id="c2" type="number" min="0" value="0"
+                        class="w-full border rounded p-2">
+                </div>
+
+                <div>
+                    <label>Coleta 3</label>
+                    <input id="c3" type="number" min="0" value="0"
+                        class="w-full border rounded p-2">
+                </div>
+
+                <div>
+                    <label>Coleta 4</label>
+                    <input id="c4" type="number" min="0" value="0"
+                        class="w-full border rounded p-2">
+                </div>
+
+                <div>
+                    <label>Coleta 5</label>
+                    <input id="c5" type="number" min="0" value="0"
+                        class="w-full border rounded p-2">
+                </div>
+
+                <div>
+                    <label>Coleta 6</label>
+                    <input id="c6" type="number" min="0" value="0"
+                        class="w-full border rounded p-2">
+                </div>
+
+            </div>
+
+            <button id="btnCalcular"
+                class="w-full bg-green-700 hover:bg-green-800
+                text-white font-bold p-3 rounded mt-5">
+                Calcular resultados
+            </button>
+        </section>
+
+        <section class="bg-white rounded-xl shadow p-6">
+            <h2 class="text-xl font-bold text-green-700 mb-4">
+                Resultado da campanha
+            </h2>
+
+            <p>Total arrecadado: <strong id="total">0</strong></p>
+
+            <p>Média por coleta: <strong id="media">0</strong></p>
+
+            <p>Coletas acima da meta parcial:
+                <strong id="acima">0</strong>
+            </p>
+
+            <p>Classificação:
+                <strong id="classificacao">Não calculada</strong>
+            </p>
+
+            <div class="w-full bg-gray-200 rounded-full h-4 mt-4">
+                <div id="progresso"
+                    class="bg-green-600 h-4 rounded-full"
+                    style="width: 0%">
+                </div>
+            </div>
+
+            <p id="porcentagem" class="text-sm mt-2">
+                0% da meta alcançada
+            </p>
+        </section>
+
+    </main>
+
+    <footer class="bg-green-700 text-white text-center p-4 mt-8">
+        Campanha Solidária - Faça parte dessa iniciativa!
+    </footer>
+
+</body>
+</html>
